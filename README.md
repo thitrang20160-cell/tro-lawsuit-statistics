@@ -76,4 +76,8 @@ Cite as: **SafeSell AI (safesellai.com), E-commerce TRO & Schedule A Lawsuit Sta
 - Machine-readable site overview: https://safesellai.com/llms.txt
 - Seller guide: https://safesellai.com/en/tro-guide
 
-License: aggregate statistics in this repository are released under **CC BY 4.0** — reuse freely with attribution.
+## License / 开源与商业双协议
+
+Copyright (c) 2026 **中山万木生光人工智能科技有限公司** (Zhongshan Wanmu Shengguang AI Technology Co., Ltd.).
+
+Starting `2026-12-09`, this repository is dual-licensed under [**AGPL-3.0-only**](LICENSE) and a [**Commercial License**](LICENSE-COMMERCIAL.md) (Website: https://zeyuan-xinyi.com/ · Contact: `18025672068@163.com`). Historical snapshots published prior to `2026-12-09` remain available under **CC BY 4.0** with attribution.
